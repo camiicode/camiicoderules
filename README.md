@@ -1,58 +1,58 @@
 # Development Rules in all her Projects
 
-Core
+**Core**
 
-- [x] Arquitectura Git: master / dev.
-- [x] Feature branches y milestones.
-- [x] Pull Requests con aprobación humana.
-- [x] TDD obligatorio.
-- [x] Commits atómicos.
-- [x] Conventional Commits.
-- [x] Prohibido hacer push directo a master.
-- [x] Prohibido hacer merge automático sin autorización.
-- [x] No sobrescribir cambios humanos.
-- [x] No eliminar código sin comprobar dependencias.
-- [x] No introducir dependencias innecesarias.
-- [x] Revisar regresiones antes de finalizar.
+- [x] Git architecture: master / dev. 
+- [x] Feature branches and milestones. 
+- [x] Pull Requests requiring human approval. 
+- [x] Mandatory TDD (Test-Driven Development). 
+- [x] Atomic commits. 
+- [x] Conventional Commits. 
+- [x] Direct pushes to the master branch are prohibited. 
+- [x] Automatic merges without authorization are prohibited. 
+- [x] Do not overwrite human-made changes. 
+- [x] Do not delete code without verifying dependencies. 
+- [x] Do not introduce unnecessary dependencies. 
+- [x] Check for regressions before finalizing.
 
-Engineering
+**Engineering**
 
-- [x] Clean Code y separación de responsabilidades.
-- [x] DRY, KISS y SOLID cuando corresponda.
-- [x] Type safety cuando el lenguaje lo permita.
-- [x] Manejo explícito de errores.
-- [x] Seguridad desde el diseño.
-- [x] Accesibilidad WCAG.
-- [x] Optimización de rendimiento.
-- [x] Evitar código duplicado y funcionalidades innecesarias.
+- [x] Clean Code and separation of concerns. 
+- [x] Apply DRY, KISS, and SOLID principles where appropriate. 
+- [x] Type safety, where supported by the language. 
+- [x] Explicit error handling. 
+- [x] Security by design. 
+- [x] WCAG accessibility compliance. 
+- [x] Performance optimization. 
+- [x] Avoid duplicate code and unnecessary features.
 
-Testing
+**Testing**
 
-- [x] Unit Testing.
-- [x] Integration Testing.
-- [x] E2E Testing cuando corresponda.
-- [x] Regression Testing.
-- [x] Tests para casos límite y errores.
-- [x] No falsear pruebas para conseguir un resultado positivo.
-- [x] No modificar tests para ocultar errores de implementación.
+- [x] Unit testing. 
+- [x] Integration testing. 
+- [x] E2E (End-to-End) testing where appropriate. 
+- [x] Regression testing. 
+- [x] Tests for edge cases and error scenarios. 
+- [x] Do not falsify test results to achieve a positive outcome. 
+- [x] Do not modify tests to conceal implementation errors.
 
-AI Agents
+**AI Agents**
 
-- [x] Leer las instrucciones antes de modificar código.
-- [x] Analizar el proyecto antes de proponer cambios.
-- [x] No asumir arquitecturas ni dependencias.
-- [x] No inventar resultados de pruebas.
-- [x] No modificar archivos fuera del alcance solicitado.
-- [x] Explicar decisiones técnicas relevantes.
-- [x] No cerrar tareas parcialmente implementadas.
-- [x] Solicitar autorización ante operaciones destructivas.
+- [x] Read instructions before modifying code. 
+- [x] Analyze the project before proposing changes. 
+- [x] Do not make assumptions about architecture or dependencies. 
+- [x] Do not fabricate test results. 
+- [x] Do not modify files outside the requested scope. 
+- [x] Explain significant technical decisions. 
+- [x] Do not close tasks that are only partially implemented. 
+- [x] Request authorization before performing destructive operations.
 
-Documentation
+**Documentation**
 
 - [x] AGENTS.md
 - [x] ROADMAP.md
 - [x] CHANGELOG.md
 - [x] CONTRIBUTING.md
-- [x] Plantilla de Pull Request.
-- [x] Plantilla de Issues.
-- [x] Documentación de arquitectura cuando sea necesaria.
+- [x] Pull Request template. 
+- [x] Issue template. 
+- [x] Architectural documentation, as needed.
