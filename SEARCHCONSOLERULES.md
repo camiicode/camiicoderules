@@ -1,71 +1,67 @@
-# Guía Completa de Acciones en Google Search Console (GSC)
+# Complete Guide to Actions in Google Search Console (GSC)
 
-Esta guía resume todo lo que puedes configurar, ejecutar y monitorear dentro de Google Search Console para gestionar la presencia de tus proyectos web en Google.
-
----
-
-## Fase 1: Configuración Inicial (Se hace una sola vez)
-
-1. **Verificar la propiedad del dominio**
-   * **Dónde:** Selector de propiedades (arriba a la izquierda) > `+ Añadir propiedad` > Tipo **Dominio**.
-   * **Acción:** Validar propiedad vía registro DNS (`TXT`) en tu proveedor (ej. Cloudflare). Cubre automáticamente `http`, `https`, `www` y subdominios.
-
-2. **Enviar el Sitemap**
-   * **Dónde:** Menú izquierdo > `Indexación > Sitemaps`.
-   * **Acción:** Pegar la ruta de tu mapa del sitio (ej. `sitemap-index.xml` o `sitemap.xml`) y pulsar **Enviar**. Le entrega a Google la lista completa de páginas de tu web.
-
-3. **Solicitar indexación manual de páginas clave**
-   * **Dónde:** Barra superior de búsqueda (**Inspeccionar cualquier URL**).
-   * **Acción:** Pegar la URL de inicio y tus páginas comerciales principales una por una, esperar el análisis y hacer clic en **Solicitar indexación** para acelerar el primer rastreo (límite aproximado de 10 solicitudes diarias).
+This guide summarizes everything you can configure, execute, and monitor within Google Search Console to manage your web projects' presence on Google.
 
 ---
 
-## Fase 2: Mantenimiento y Control Técnico (Bajo demanda)
+## Phase 1: Initial Setup (One-time process)
 
-1. **Verificar cómo Google ve una página en vivo**
-   * **Dónde:** Barra superior > Inspeccionar URL > botón **Probar URL publicada** (arriba a la derecha).
-   * **Acción:** Permite ver una captura y el código HTML exacto que Googlebot renderiza, ideal para confirmar que tus aplicaciones en Astro/React no cargan en blanco.
+1. **Verify Domain Ownership**
+* **Where:** Property selector (top left) > `+ Add property` > **Domain** type. 
+* **Action:** Validate ownership via a DNS record (`TXT`) through your provider (e.g., Cloudflare). This automatically covers `http`, `https`, `www`, and subdomains.
 
-2. **Validar correcciones de errores**
-   * **Dónde:** `Indexación > Páginas` (o en informes de *Métricas web* / *HTTPS*).
-   * **Acción:** Si Google reporta un error (ej. un enlace roto `404` o bloqueo por `robots.txt`), tras corregirlo en tu código debes entrar al detalle del error y pulsar **Validar corrección** para que Google lo vuelva a revisar.
+2. **Submit a Sitemap**
+* **Where:** Left-hand menu > `Indexing > Sitemaps`. 
+* **Action:** Paste the path to your sitemap (e.g., `sitemap-index.xml` or `sitemap.xml`) and click **Submit**. This provides Google with a complete list of the pages on your website.
 
-3. **Ocultar o eliminar URLs temporalmente**
-   * **Dónde:** `Indexación > Retirada de URLs > Nueva solicitud`.
-   * **Acción:** Bloquea durante 6 meses que una URL aparezca en los resultados de búsqueda (útil si publicaste por error una ruta de prueba o borraste una página).
-
----
-
-## Fase 3: Análisis y Optimización SEO (Revisión semanal/mensual)
-
-1. **Analizar palabras clave y tráfico orgánico**
-   * **Dónde:** `Rendimiento > Resultados de búsqueda`.
-   * **Acción:** Activar las métricas de *Clics, Impresiones, CTR medio* y *Posición media*. Revisar la pestaña **Consultas** para descubrir qué términos exactos buscan los usuarios y añadir esas frases en tus títulos y textos.
-
-2. **Auditar el estado de indexación**
-   * **Dónde:** `Indexación > Páginas`.
-   * **Acción:** Revisar el bloque *Por qué no se indexan las páginas*. Si ves rutas importantes marcadas como **"Rastreada: actualmente sin indexar"**, significa que necesitan más contenido de valor o diferenciarse mejor de otras páginas.
-
-3. **Monitorear velocidad y experiencia de usuario**
-   * **Dónde:** `Experiencia > Métricas web principales` (Core Web Vitals) y `HTTPS`.
-   * **Acción:** Confirmar que las URLs estén en estado **Bueno** (verde) tanto en dispositivos móviles como en ordenador.
-
-4. **Revisar enlaces internos y externos**
-   * **Dónde:** Menú izquierdo (al final) > `Enlaces`.
-   * **Acción:** Consultar qué sitios web externos enlazan hacia tus proyectos y cuáles de tus páginas internas tienen mayor autoridad.
+3. **Request Manual Indexing for Key Pages**
+* **Where:** Top search bar (**Inspect any URL**). 
+* **Action:** Paste the URL of your homepage and your main commercial pages one by one, wait for the analysis, and click **Request indexing** to accelerate the initial crawl (limit is approximately 10 requests per day).
 
 ---
 
-## Fase 4: Administración de la Cuenta (`Ajustes`)
+## Phase 2: Maintenance and Technical Control (On-demand)
 
-1. **Gestionar accesos del equipo o clientes**
-   * **Dónde:** `Ajustes > Usuarios y permisos`.
-   * **Acción:** Añadir correos de socios, desarrolladores o clientes con permisos de *Propietario*, *Completo* o *Restringido* (solo lectura).
+1. **Check How Google Sees a Live Page**
+* **Where:** Top search bar > Inspect URL > **Test live URL** button (top right). 
+* **Action:** Allows you to view a screenshot and the exact HTML code rendered by Googlebot—ideal for confirming that your Astro/React applications are not loading as blank pages. 2. **Validate error fixes**
+* **Where:** `Indexing > Pages` (or in *Web Vitals* / *HTTPS* reports). 
+* **Action:** If Google reports an error (e.g., a `404` broken link or a block via `robots.txt`), once you have corrected it in your code, go to the error details and click **Validate fix** so that Google can re-examine it.
 
-2. **Notificar mudanza de dominio**
-   * **Dónde:** `Ajustes > Cambio de dirección`.
-   * **Acción:** Avisar a Google si decides migrar todo un proyecto hacia un dominio nuevo para transferir su posicionamiento.
+3. **Temporarily hide or remove URLs**
+* **Where:** `Indexing > Removals > New request`. 
+* **Action:** Prevent a URL from appearing in search results for 6 months (useful if you accidentally published a test path or deleted a page).
 
-3. **Eliminar propiedades antiguas**
-   * **Dónde:** `Ajustes > Quitar propiedad`.
-   * **Acción:** Limpiar de tu lista proyectos abandonados o dominios que ya no administras.
+---
+
+## Phase 3: SEO Analysis and Optimization (Weekly/Monthly Review)
+
+1. **Analyze keywords and organic traffic**
+* **Where:** `Performance > Search results`. 
+* **Action:** Enable the metrics for *Clicks, Impressions, Average CTR*, and *Average position*. Check the **Queries** tab to discover the exact terms users are searching for, and incorporate those phrases into your titles and text.
+
+2. **Audit indexing status**
+* **Where:** `Indexing > Pages`. 
+* **Action:** Review the *Why pages aren't indexed* section. If you see important paths marked as **"Crawled - currently not indexed,"** it means they require more valuable content or need to be better differentiated from other pages.
+
+3. **Monitor speed and user experience**
+* **Where:** `Experience > Core Web Vitals` and `HTTPS`. 
+* **Action:** Confirm that your URLs have a **Good** (green) status on both mobile and desktop devices. 4. **Review internal and external links**
+* **Where:** Left-hand menu (at the bottom) > `Links`. 
+* **Action:** Check which external websites link to your projects and identify which of your internal pages hold the most authority.
+
+---
+
+## Phase 4: Account Management (`Settings`)
+
+1. **Manage access for team members or clients**
+* **Where:** `Settings > Users and permissions`. 
+* **Action:** Add the email addresses of partners, developers, or clients, assigning them *Owner*, *Full*, or *Restricted* (read-only) permissions.
+
+2. **Notify of a domain migration**
+* **Where:** `Settings > Change of address`. 
+* **Action:** Inform Google if you decide to migrate an entire project to a new domain, in order to transfer its search rankings.
+
+3. **Remove old properties**
+* **Where:** `Settings > Remove property`. 
+* **Action:** Clean up your list by removing abandoned projects or domains you no longer manage.
