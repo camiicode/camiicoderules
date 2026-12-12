@@ -4,32 +4,21 @@ This guide outlines the essential rules and settings to ensure that Google and t
 
 ---
 
-## 1. Google Search Console Verification
-* **Path in Google Search Console:** Add property > Domain.
-* **Automatic:** Select `Cloudflare.com` as the provider > **Start verification** > Authorize via the pop-up window.
-* **Manual (if automatic verification fails):**
-1. Change the provider to *Any DNS provider* and copy the `TXT` record (`google-site-verification=...`). 
-2. Go to Cloudflare > **DNS > Records > Add record**. 
-3. Configure: Type `TXT`, Name `@`, Content `[copied code]`. 
-4. Save, then return to Search Console to verify.
-
----
-
-## 2. Redirecting `www` to the Root Domain (301)
+## 1. Redirecting `www` to the Root Domain (301)
 *Prevents Google from indexing two different versions of the same site (`https://domain.com` and `domain.com`).*
 * **DNS Prerequisite:** Ensure there is an `A` or `CNAME` record named `www` with the **orange cloud (Proxy)** enabled.
 * **Path:** `Rules > Redirect Rules > Create rule`.
 * **Configuration:** Use the **"Redirect WWW to root"** template (set to `301 - Permanent Redirect`, with "preserve query string" enabled) and **Deploy**.
 * **Applies to:** Root domains (e.g., `tomanote.app`, `avsegurosreal.com`, `kajja.online`). **Does not apply** to subdomains such as `docs.` or `blog.`. ---
 
-## 3. Enforce Secure Connection (HTTPS)
+## 2. Enforce Secure Connection (HTTPS)
 * **Path:** `SSL/TLS > Edge Certificates`.
 * **Action:** Toggle on **Always Use HTTPS**.
 * **Applies to:** All projects and subdomains.
 
 ---
 
-## 4. URL Normalization
+## 3. URL Normalization
 *Cleans up double slashes (`//`) or improperly encoded characters before they reach your server or hosting provider.*
 * **Path:** `Rules > Settings > URL Normalization`.
 * **Action:** Enable **Normalize incoming URLs** and **Normalize URLs to origin**.
@@ -37,7 +26,7 @@ This guide outlines the essential rules and settings to ensure that Google and t
 
 ---
 
-## 5. Removing Junk Parameters (`fbclid`, `utm_`, `gclid`)
+## 4. Removing Junk Parameters (`fbclid`, `utm_`, `gclid`)
 *Prevents duplicate URLs when links are shared via social media.*
 * **Path:** `Rules > Redirect Rules > Create rule`.
 * **Configuration:**
@@ -46,7 +35,7 @@ This guide outlines the essential rules and settings to ensure that Google and t
 * **Status Code:** `301` | **Uncheck** *Preserve query string*.
 * **When NOT to use:** If you use analytics tools (Google Analytics, Umami, Plausible) and need to track which campaign or social network your visitors are coming from. In that case, rely on the `<link rel="canonical">` tag within your HTML code. ---
 
-## 6. Full Cache Rule (Speed ​​and Core Web Vitals)
+## 5. Full Cache Rule (Speed ​​and Core Web Vitals)
 *Drastically speeds up loading by serving HTML directly from Cloudflare’s servers.*
 * **Path:** `Caching > Cache Rules > Create rule`.
 * **Configuration:**
@@ -58,7 +47,7 @@ This guide outlines the essential rules and settings to ensure that Google and t
 
 ---
 
-## 7. Response Headers and Security
+## 6. Response Headers and Security
 * **Path:** `Rules > Configuration > Managed Transforms`.
 * **Action (in the *HTTP response headers* section at the bottom):**
 * Enable **Remove "X-Powered-By" headers**. 
