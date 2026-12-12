@@ -62,9 +62,9 @@ This guide outlines the essential rules and settings to ensure that Google and t
 
 ---
 
-## 8. Indexación Instantánea en Bing e IA (IndexNow / Crawler Hints)
-*Notifica automáticamente a Bing, DuckDuckGo y motores de IA (ChatGPT/Copilot) cada vez que actualizas tu web o purgas la caché, sin necesidad de subir archivos `.txt` a tu código.*
-* **Ruta:** `Almacenamiento en caché > Configuración`.
-* **Acción:** Buscar la tarjeta **Sugerencias para rastreadores** (*Crawler Hints*) y activar el interruptor.
-* **Aplica a:** Todos los proyectos y subdominios (cubre automáticamente `docs.` y `blog.`).
+## 8. Instant Indexing for Bing and AI (IndexNow / Crawler Hints)
+*Automatically notifies Bing, DuckDuckGo, and AI engines (ChatGPT/Copilot) whenever you update your website or purge the cache—no need to upload `.txt` files to your codebase.*
+* **Path:** `Caching > Settings`.
+* **Action:** Locate the **Crawler Hints** card and toggle the switch on.
+* **Applies to:** All projects and subdomains (automatically covers `docs.` and `blog.`).
 
