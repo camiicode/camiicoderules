@@ -56,6 +56,15 @@ This guide outlines the essential rules and settings to ensure that Google and t
 
 ---
 
-## 8. Bots and AI Crawlers
+## 7. Bots and AI Crawlers
 * **Bot Fight Mode (`Security > Configuration > Bots`):** Keep **disabled** during the initial stages to avoid accidentally blocking link previews (on WhatsApp/social media) or SEO auditing tools.
 * **AI Crawl Control (`AI Crawl Control` in the main menu):** Keep set to **Allow** so that AI engines (ChatGPT, Perplexity, Claude) can read and recommend your projects.
+
+---
+
+## 8. Indexación Instantánea en Bing e IA (IndexNow / Crawler Hints)
+*Notifica automáticamente a Bing, DuckDuckGo y motores de IA (ChatGPT/Copilot) cada vez que actualizas tu web o purgas la caché, sin necesidad de subir archivos `.txt` a tu código.*
+* **Ruta:** `Almacenamiento en caché > Configuración`.
+* **Acción:** Buscar la tarjeta **Sugerencias para rastreadores** (*Crawler Hints*) y activar el interruptor.
+* **Aplica a:** Todos los proyectos y subdominios (cubre automáticamente `docs.` y `blog.`).
+
